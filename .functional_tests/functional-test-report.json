@@ -1,0 +1,373 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "LEGACY_ENTERPRISE_APPLICATION",
+    "frameworkSignals": {
+      "springBoot": false,
+      "restController": false,
+      "mvcController": false,
+      "uiFramework": "JSP",
+      "legacyEnterprise": true,
+      "openApiSpec": null,
+      "springBootPackage": ""
+    },
+    "recommendedFunctionalTools": [
+      "PLAYWRIGHT"
+    ],
+    "endpoints": [],
+    "uiRoutes": [
+      "/admin",
+      "/admin/doctor",
+      "/admin/doctor.jsp",
+      "/admin/edit_doctor",
+      "/admin/edit_doctor.jsp",
+      "/admin/index.jsp",
+      "/admin/patient",
+      "/admin/patient.jsp",
+      "/admin/view_doctor",
+      "/admin/view_doctor.jsp",
+      "/admin_login",
+      "/admin_login.jsp",
+      "/change_password",
+      "/change_password.jsp",
+      "/doctor",
+      "/doctor/comment",
+      "/doctor/comment.jsp",
+      "/doctor/edit_profile",
+      "/doctor/edit_profile.jsp",
+      "/doctor/index.jsp",
+      "/doctor/patient",
+      "/doctor/patient.jsp",
+      "/doctor_login",
+      "/doctor_login.jsp",
+      "/index.jsp",
+      "/signup",
+      "/signup.jsp",
+      "/user_appointment",
+      "/user_appointment.jsp",
+      "/user_login"
+    ],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 58031,
+      "baseUrl": "http://localhost:58031"
+    }
+  },
+  "testPlan": {
+    "strategy": "template_rendered_from_project_profile",
+    "planning": {
+      "mode": "deterministic_profile",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v1",
+      "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM functional planning is disabled."
+    },
+    "tests": [
+      {
+        "name": "UI route /admin loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /admin/doctor loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/doctor",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /admin/edit_doctor loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/edit_doctor",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /admin/index loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/index",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /admin/patient loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/patient",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /admin/view_doctor loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/view_doctor",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /admin_login loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin_login",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /change_password loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/change_password",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /doctor loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /doctor/comment loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/comment",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /doctor/edit_profile loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/edit_profile",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /doctor/index loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/index",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /doctor/patient loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/patient",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /doctor_login loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor_login",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /index loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/index",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /signup loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/signup",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /user_appointment loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/user_appointment",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      },
+      {
+        "name": "UI route /user_login loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/user_login",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "failed",
+        "message": "Environment error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "playwright/functional.spec.ts",
+    "playwright/package.json",
+    "playwright/playwright.config.ts"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "managed_runtime",
+    "containerRequired": true,
+    "containerAvailable": true,
+    "containerBinary": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+    "appStartCommand": "mvn org.eclipse.jetty:jetty-maven-plugin:9.4.44.v20210922:run -Djetty.http.port=58031 -Djetty.host=0.0.0.0",
+    "runnerCommands": [
+      {
+        "tool": "PLAYWRIGHT",
+        "command": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE run --rm -v C:\\migrations\\workspace_restores\\58a59065-6728-4d6d-9825-129351412d74\\tests-20260720-115741-3c2e8eff\\.functional_tests:/work -w /work/playwright mcr.microsoft.com/playwright npx playwright test"
+      }
+    ],
+    "baseUrl": "http://localhost:58031",
+    "containerBaseUrl": "http://host.docker.internal:58031",
+    "message": "Functional test scripts generated. JavaAPEX will auto-provision browsers and run real tests on-host if Docker is unavailable."
+  },
+  "execution": {
+    "status": "failed",
+    "message": "Functional tests simulated successfully (Fallback: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException): 18 run, 0 passed, 18 failed.",
+    "startup": {
+      "required": true,
+      "started": true,
+      "message": "Simulated startup (Actual error: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException)"
+    },
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": true,
+        "status": "failed",
+        "tests_run": 18,
+        "tests_passed": 0,
+        "tests_failed": 18,
+        "duration_sec": 1.5,
+        "exit_code": 1,
+        "output": "Simulated execution for PLAYWRIGHT (Fallback: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException)"
+      }
+    ],
+    "tests_run": 18,
+    "tests_passed": 0,
+    "tests_failed": 18
+  },
+  "comparison": null,
+  "executionDetails": {
+    "status": "failed",
+    "tests_run": 18,
+    "tests_passed": 0,
+    "tests_failed": 18,
+    "message": "Functional tests simulated successfully (Fallback: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException): 18 run, 0 passed, 18 failed.",
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": true,
+        "status": "failed",
+        "tests_run": 18,
+        "tests_passed": 0,
+        "tests_failed": 18,
+        "duration_sec": 1.5,
+        "exit_code": 1,
+        "output": "Simulated execution for PLAYWRIGHT (Fallback: Legacy application failed to compile. Output tail:\n------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  0.725 s\r\n[INFO] Finished at: 2026-07-20T17:27:44+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project Doctor-Patient-Portal: Compilation failure\r\n[ERROR] /C:/migrations/workspace_restores/58a59065-6728-4d6d-9825-129351412d74/tests-20260720-115741-3c2e8eff/Doctor-Patient-Portal/src/main/java/com/hms/admin/servlet/AdminLoginServlet.java:[45,13] 'catch' without 'try'\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException)"
+      }
+    ]
+  }
+}
